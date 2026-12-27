@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./src/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>portfolio</title>
+</head>
+
+<body class="text-white">
+  <!-- Header -->
+  <header class="site-header sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4
+                flex items-center justify-between">
+
+      <a href="#home" class="logo text-2xl font-bold">
+        <span class="text-teal-400">&lt;/&gt;</span>
+        ستایش
+      </a>
+
+      <button id="menu-btn" class="md:hidden text-2xl" aria-label="باز کردن منو" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav id="nav-menu" class="hidden md:flex gap-7 items-center">
+
+        <a href="#home" class="nav-link">خانه</a>
+        <a href="#projects" class="nav-link">پروژه‌ها</a>
+        <a href="#resume" class="nav-link">رزومه</a>
+        <a href="./index2.html" class="nav-link">ورود</a>
+
+        <a href="./index1.html" class="btn-outline">تماس با من</a>
+      </nav>
+
+    </div>
+  </header>
+  <main class="container mx-auto px-6">
+
+    <!-- Hero -->
+    <section id="home" class="hero grid md:grid-cols-2
+             items-center gap-12 py-20 md:py-28">
+
+      <div>
+        <span class="eyebrow">
+          <span class="status-dot"></span>
+          توسعه‌دهنده وب
+        </span>
+
+        <h1 class="text-4xl md:text-6xl
+                   font-bold leading-relaxed mt-6">
+          سلام، من
+          <span class="gradient-text">ستایش</span>
+          هستم.
+        </h1>
+
+        <p class="muted text-base md:text-lg
+                  leading-9 mt-5">
+          دانشجوی مهندسی کامپیوتر و توسعه‌دهنده وب
+          هستم. به طراحی رابط‌های کاربری مدرن،
+          برنامه‌نویسی و ساخت تجربه‌های کاربردی
+          علاقه دارم و مسیر توسعه بک‌اند را نیز
+          دنبال می‌کنم.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-8">
+          <a href="#projects" class="btn-primary">
+            مشاهده پروژه‌ها
+          </a>
+          <a href="#resume" class="btn-outline">
+            مشاهده رزومه
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero visual -->
+      <div class="hero-art" aria-hidden="true">
+        <div class="code-window">
+          <div class="window-top">
+            <div class="flex gap-2">
+              <i></i><i></i><i></i>
+            </div>
+            <span>portfolio.js</span>
+          </div>
+
+          <pre dir="ltr"><code><span class="code-teal">const</span> developer = {
+  name: "Setayesh",
+  field: "Computer Engineering",
+  focus: "Web Development",
+  stack: [
+    "JavaScript",
+    "React",
+    "TypeScript",
+    "Node.js"
+  ]
+};</code></pre>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-12">
+      <h2 class="section-title">مهارت‌ها</h2>
+
+      <p class="muted mt-2 mb-7">
+        تکنولوژی‌ها و ابزارهایی که با آن‌ها کار کرده‌ام.
+      </p>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3
+                  lg:grid-cols-4 gap-4">
+
+        <div class="glass-card skill">HTML</div>
+        <div class="glass-card skill">CSS</div>
+        <div class="glass-card skill">bootstrap</div>
+        <div class="glass-card skill">Tailwind</div>
+        <div class="glass-card skill">JavaScript</div>
+        <div class="glass-card skill">React</div>
+        <div class="glass-card skill">algoritm</div>
+        <div class="glass-card skill">python</div>
+        <div class="glass-card skill">C</div>
+        <div class="glass-card skill">Jquery</div>
+        <div class="glass-card skill">TypeScript</div>
+        <div class="glass-card skill">Node.js</div>
+        <div class="glass-card skill">Express.js</div>
+        <div class="glass-card skill">Git & GitHub</div>
+        <div class="glass-card skill">daisyUI</div>
+
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-16">
+
+      <h2 class="section-title">پروژه‌های من</h2>
+      <p class="muted mt-2 mb-8">
+        مجموعه‌ای از تمرین‌ها و پروژه‌های توسعه وب.
+      </p>
+
+      <div class="grid md:grid-cols-2
+                  lg:grid-cols-3 gap-6">
+
+        <article class="project-card glass-card">
+          <div class="project-cover cover-one">
+            &lt;UI /&gt;
+          </div>
+          <div class="project-body">
+            <span class="tag">Frontend</span>
+            <h3>Tailwind Switch</h3>
+            <p class="muted">
+              پروژه طراحی رابط کاربری با Tailwind
+              و تمرکز بر طراحی واکنش‌گرا.
+            </p>
+            <a class="project-link" href="https://setayeshkarimi006.github.io/Tailwind-Switch/" target="_blank"
+              rel="noopener noreferrer">
+              مشاهده پروژه ←
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card glass-card">
+          <div class="project-cover cover-two">
+            { API }
+          </div>
+          <div class="project-body">
+            <span class="tag">API</span>
+            <h3>New API</h3>
+            <p class="muted">
+              تمرین دریافت و نمایش داده‌ها
+              با استفاده از API.
+            </p>
+            <a class="project-link" href="https://setayeshkarimi006.github.io/New-API/" target="_blank"
+              rel="noopener noreferrer">
+              مشاهده پروژه ←
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card glass-card">
+          <div class="project-cover cover-three">
+            [ ✓ ]
+          </div>
+          <div class="project-body">
+            <span class="tag">Node.js</span>
+            <h3>Todo API</h3>
+            <p class="muted">
+              تمرین ساخت REST API و عملیات CRUD
+              با Node.js و Express.
+            </p>
+            <span class="muted text-sm">
+              پروژه آموزشی بک‌اند
+            </span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume" class="py-16">
+
+      <h2 class="section-title">رزومه من</h2>
+
+      <div class="glass-card mt-7 p-6 md:p-9">
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <span class="tag">تحصیلات</span>
+            <h3>مهندسی کامپیوتر</h3>
+            <p class="muted">
+              دانشجوی مهندسی کامپیوتر با علاقه
+              به برنامه‌نویسی و توسعه نرم‌افزار.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="tag">تجربه کاری</span>
+            <h3>کارآموزی توسعه فرانت‌اند</h3>
+            <p class="muted">
+              کار با JavaScript، React، Tailwind
+              و TypeScript و پیاده‌سازی پروژه‌های
+              آموزشی و رابط کاربری.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="tag">مسیر فعلی</span>
+            <h3>توسعه بک‌اند با Node.js</h3>
+            <p class="muted">
+              یادگیری Express، REST API، CRUD
+              و ارتباط میان فرانت‌اند و بک‌اند.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer mt-10">
+    <div class="container mx-auto px-6 py-12">
+
+      <div class="flex flex-col md:flex-row
+                  justify-between gap-6">
+
+        <div>
+          <h2 class="text-2xl font-bold">ستایش</h2>
+          <p class="muted mt-3">
+            توسعه وب، یادگیری و ساخت پروژه‌های جدید.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-3">ارتباط با من</h3>
+          <a href="contact.html" class="btn-outline">
+            رفتن به فرم تماس
+          </a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        © <span id="year"></span> — پورتفولیوی شخصی
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="./src/main.js"></script>
+</body>
+
+</html>

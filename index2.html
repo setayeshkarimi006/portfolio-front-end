@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود</title>
+    <link rel="stylesheet" href="./src/style.css">
+
+</head>
+
+<body class="min-h-screen flex flex-col text-white">
+
+    <header class="site-header">
+        <div class="container mx-auto px-6 py-4 flex
+                items-center justify-between">
+            <a href="index.html" class="logo text-2xl font-bold">
+                <span class="text-teal-400">&lt;/&gt;</span> ستایش
+            </a>
+            <a href="index.html" class="btn-outline">بازگشت به خانه</a>
+        </div>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center px-5 py-12">
+        <section class="glass-card w-full max-w-md p-6 sm:p-10">
+            <div class="text-center mb-8">
+                <span class="social-icon mx-auto" aria-hidden="true">↪</span>
+                <h1 class="section-title mt-4">ورود به حساب</h1>
+                <p class="muted mt-2">اطلاعات ورود خود را وارد کنید.</p>
+            </div>
+
+            <form id="login-form" class="space-y-5">
+                <div>
+                    <label for="login-email" class="form-label">ایمیل</label>
+                    <input id="login-email" name="email" type="email" class="form-input" dir="ltr"
+                        autocomplete="username" placeholder="example@email.com" required>
+                </div>
+
+                <div>
+                    <label for="login-password" class="form-label">رمز عبور</label>
+                    <input id="login-password" name="password" type="password" class="form-input"
+                        autocomplete="current-password" minlength="8" required>
+                    <button type="button" id="toggle-password" class="password-toggle" aria-pressed="false">
+                        نمایش رمز عبور
+                    </button>
+                </div>
+
+                <button type="submit" class="btn-primary w-full">ورود</button>
+                <p id="login-status" role="status" class="text-sm text-teal-300"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer text-center p-5">
+        © <span id="year"></span> — پورتفولیوی شخصی
+    </footer>
+    <script src="./src/main.js"></script>
+</body>
+
+</html>
